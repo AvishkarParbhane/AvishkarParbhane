@@ -8,10 +8,9 @@ Welcome to my GitHub profile! I enjoy building hands-on hardware and software pr
 
 * **[Pick and Place Robotic Arm Vehicle](https://github.com/AvishkarParbhane/pick-and-place-robotic-arm-vehicle)**  
   An automated robotic vehicle designed to pick, transport, and place objects with precision.
-* **[Smart Traffic Management System using IoT](https://github.com/AvishkarParbhane/SMART-TRAFFIC-MANAGEMENT-SYSTEM-USING-IOT)**  
+* **[Smart Traffic Management System using IoT](https://github.com/AvishkarParbhane/SMART-TRAFFIC-MANAGEMENT-SYSTEM-USING-IOT)** 
   An IoT-based solution aimed at optimizing traffic flow and reducing congestion using real-time sensor data.
-* **[Capstone Project](https://github.com/AvishkarParbhane/capstoneproject)**  
-  My comprehensive capstone engineering project bringing together core technical concepts.
+
 
 ---
 
